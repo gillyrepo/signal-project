@@ -175,69 +175,69 @@ const getMockInvites = () => [
   {
     message_id: "mock-msg-1",
     category: "oportunidade/parceria",
-    summary: "Proposta de parceria para integração de CRM com WhatsApp.",
-    topics: ["Parceria", "Integração", "CRM"],
+    summary: "Proposta detalhada de parceria para integração entre o WhatsApp CRM e ferramentas de automação como n8n e ActiveCampaign. O contato deseja agendar uma call técnica de 15 minutos para discutir segurança de dados (LGPD) e custos de API.",
+    topics: ["Integração", "CRM", "ActiveCampaign", "n8n", "Segurança", "Compliance"],
     direction: "inbound",
-    name: "Gilly (Você)",
+    name: "Gilly (Você - DevOps & Lead)",
     phone: "mock-phone-1",
-    at: new Date(Date.now() - 2 * 60 * 60 * 1000).toISOString(), // 2 hours ago
-    text: "Olá! Vi seu perfil e gostaria de propor uma parceria para integrarmos o CRM com o WhatsApp. Topa uma call amanhã às 14h?",
-    message_count: 3,
+    at: new Date(Date.now() - 10 * 60 * 1000).toISOString(), // 10 minutes ago
+    text: "Fala Bruno! Beleza? Acompanho seu trabalho no Replit e achei o projeto do Sinal sensacional. Estamos com uma operação de vendas rodando e queríamos muito acoplar essa inteligência de WhatsApp ao nosso CRM interno e disparar webhooks para o ActiveCampaign e n8n. Você teria disponibilidade para um bate-papo de 15 minutos amanhã à tarde? Queríamos alinhar como fazer isso mantendo a segurança dos dados dos leads (compliance com LGPD).",
+    message_count: 8,
     status: mockStatuses["mock-phone-1"] || "aberto",
     contact_id: null
   },
   {
     message_id: "mock-msg-2",
     category: "convite",
-    summary: "Convite para palestrar no painel de IA Generativa da Tech Ventures.",
-    topics: ["Palestra", "IA Generativa", "Evento"],
+    summary: "Convite formal para Bruno Okamoto palestrar como painelista principal no TechSummit 2026 sobre a aplicação prática de LLMs locais em CRM e atendimento ao cliente. Detalhes de logística e honorários incluídos.",
+    topics: ["Palestra", "IA Generativa", "TechSummit 2026", "LLMs", "Cases Práticos"],
     direction: "inbound",
-    name: "Ana Silva (Tech Ventures)",
+    name: "Ana Silva (CEO @ Tech Ventures)",
     phone: "mock-phone-2",
-    at: new Date(Date.now() - 24 * 60 * 60 * 1000).toISOString(), // 1 day ago
-    text: "Oi Bruno, gostaria de te convidar para palestrar no nosso painel de IA generativa no próximo mês. O evento será híbrido.",
-    message_count: 1,
+    at: new Date(Date.now() - 60 * 60 * 1000).toISOString(), // 1 hour ago
+    text: "Olá Bruno, tudo bem? Sou a Ana da Tech Ventures. Estamos organizando o TechSummit 2026 e gostaríamos muito de contar com você no painel sobre 'IA Aplicada aos Negócios'. Sua experiência desenvolvendo o Sinal e aplicando IA diretamente em fluxos de mensagens é exatamente o tipo de caso prático que nosso público quer ver. O evento será no dia 15 de Outubro em São Paulo. Cobrimos as despesas de transporte e hospedagem, além de um pró-labore de palestra. O que acha?",
+    message_count: 3,
     status: mockStatuses["mock-phone-2"] || "aberto",
     contact_id: null
   },
   {
     message_id: "mock-msg-3",
-    category: "convite",
-    summary: "Acompanhamento do convite de participação no Beta Fechado.",
-    topics: ["Beta", "Feedback", "CRM"],
+    category: "oportunidade/parceria",
+    summary: "Acompanhamento de proposta de parceria enviada para o Grupo Pão de Açúcar (GPA). Discutindo volume de dados, infraestrutura dedicada no Supabase e estimativa de custos de servidores.",
+    topics: ["GPA", "B2B Enterprise", "Infraestrutura", "Proposta Comercial", "Supabase"],
     direction: "outbound",
-    name: "Carlos Mendonça (Sócio)",
+    name: "Carlos Mendonça (Sócio Diretor)",
     phone: "mock-phone-3",
-    at: new Date(Date.now() - 3 * 24 * 60 * 60 * 1000).toISOString(), // 3 days ago
-    text: "Enviei o convite para o time de produto participar do beta fechado. Vamos aguardar o retorno deles.",
-    message_count: 2,
+    at: new Date(Date.now() - 24 * 60 * 60 * 1000).toISOString(), // 1 day ago
+    text: "Seguem os detalhes da arquitetura que desenhamos para o time de TI do GPA. Eles estão muito preocupados com a latência das consultas ao Supabase devido ao alto volume de mensagens diárias (cerca de 50 mil mensagens). Sugeri usarmos réplicas de leitura e uma instância dedicada para rodar os jobs de IA. Fiquei de enviar o orçamento final até sexta-feira.",
+    message_count: 12,
     status: mockStatuses["mock-phone-3"] || "aberto",
     contact_id: null
   },
   {
     message_id: "mock-msg-4",
     category: "oportunidade/parceria",
-    summary: "Interesse em demonstração comercial e orçamento do Sinal.",
-    topics: ["Demo", "Vendas", "Orçamento"],
+    summary: "Projeto piloto de triagem automática de pacientes via WhatsApp concluído e aprovado pelo conselho hospitalar. Cartão movido para resolvido após assinatura do contrato de implantação oficial.",
+    topics: ["Saúde", "Piloto Aprovado", "Triagem de Pacientes", "Contrato Assinado"],
     direction: "inbound",
-    name: "Mariana Costa",
+    name: "Dra. Mariana Costa (Diretora Hospitalar)",
     phone: "mock-phone-4",
-    at: new Date(Date.now() - 4 * 24 * 60 * 60 * 1000).toISOString(), // 4 days ago
-    text: "Gostaria de agendar uma demonstração do Sinal para a nossa operação de vendas. Qual seu horário disponível?",
-    message_count: 4,
+    at: new Date(Date.now() - 3 * 24 * 60 * 60 * 1000).toISOString(), // 3 days ago
+    text: "Excelente notícia, Bruno! O conselho diretor aprovou o orçamento para a fase 1 de implantação da triagem automática baseada nos tópicos do Sinal no hospital. Acabei de assinar digitalmente o contrato de prestação de serviços. O time de TI do hospital entrará em contato para liberar os acessos de VPN.",
+    message_count: 15,
     status: mockStatuses["mock-phone-4"] || "resolvido",
     contact_id: null
   },
   {
     message_id: "mock-msg-5",
     category: "convite",
-    summary: "Mensagem de spam comercial sobre compra de seguidores.",
-    topics: ["Spam", "Redes Sociais"],
+    summary: "Mensagem de spam automatizada oferecendo ferramentas piratas de disparo de mensagens em massa e scraping de contatos do Instagram.",
+    topics: ["Spam", "Blackhat Marketing", "Disparador em Massa", "Scraping"],
     direction: "inbound",
     name: "Spam Bot 9000",
     phone: "mock-phone-5",
     at: new Date(Date.now() - 5 * 24 * 60 * 60 * 1000).toISOString(), // 5 days ago
-    text: "COMPRE AGORA SEGUIDORES REAIS E ATIVOS COM 90% DE DESCONTO!!! CLIQUE AQUI",
+    text: "🚀 AUMENTO IMEDIATO DE FATURAMENTO! Dispare 10.000 mensagens por dia sem banimento no WhatsApp! Ferramenta extratora de contatos do Instagram grátis na compra do plano anual. Clique no link para garantir a promoção por apenas R$ 49,90/mês!",
     message_count: 1,
     status: mockStatuses["mock-phone-5"] || "ignorado",
     contact_id: null
